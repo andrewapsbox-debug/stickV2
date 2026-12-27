@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "opstick",
+  "version": "1.0.1",
+  "name": "Op Stick",
+  "description": "Палка для операторов по команде /opslot",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.opstick.OpStick"] },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
